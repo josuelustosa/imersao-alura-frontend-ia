@@ -8,53 +8,39 @@
         content="width=device-width, initial-scale=1.0"
     >
     <title>Perfis | Netflix</title>
+
+    <link
+        rel="stylesheet"
+        href="./assets/style.css"
+    >
 </head>
 
 <body>
     <main>
-        <h1>Quem está assistindo?</h1>
-        <div class="profiles">
-            <div class="profile">
-                <img
-                    src="./assets/images/perfil-1.png"
-                    alt="Perfil 1 - Mascote Octocat do GitHub"
-                    title="Perfil 1 - Mascote Octocat do GitHub"
-                >
-                <p>Perfil 1</p>
-            </div>
-            <div class="profile">
-                <img
-                    src="./assets/images/perfil-2.png"
-                    alt="Perfil 2 - Mascote Lux do Linux"
-                    title="Perfil 2 - Mascote Lux do Linux"
-                >
-                <p>Perfil 2</p>
-            </div>
-            <div class="profile">
-                <img
-                    src="./assets/images/perfil-3.png"
-                    alt="Perfil 3 - Mascote Moby Dock do Docker"
-                    title="Perfil 3 - Mascote Moby Dock do Docker"
-                >
-                <p>Perfil 3</p>
-            </div>
-            <div class="profile">
-                <img
-                    src="./assets/images/perfil-4.png"
-                    alt="Perfil 4 - Mascote elePHPant do PHP"
-                    title="Perfil 4 - Mascote elePHPant do PHP"
-                >
-                <p>Perfil 4</p>
-            </div>
-            <div class="profile">
-                <img
-                    src="./assets/images/perfil-5.png"
-                    alt="Perfil 5 - Mascote Gopher do Golang"
-                    title="Perfil 5 - Mascote Gopher do Golang"
-                >
-                <p>Perfil 5</p>
-            </div>
+        <section aria-labelledby="profiles-heading">
+            <h1 id="profiles-heading">Quem está assistindo?</h1>
+
+            <ul
+                id="profiles-list"
+                class="profiles"
+                aria-label="Lista de perfis"
+            >
+                <!-- 
+                    O elemento filho semântico (li) está sendo renderizado de maneira dinâmica com JavaScript.
+                    Encotre-o no arquivo "profiles.js".
+                -->
+            </ul>
+
+            <button
+                type="button"
+                class="manage-profiles"
+            >
+                Gerenciar perfis
+            </button>
+        </section>
     </main>
+
+    <script src="./assets/profiles.js"></script>
 </body>
 
 </html>
