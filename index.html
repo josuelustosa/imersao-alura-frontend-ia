@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html
+    lang="pt-BR"
+    data-theme="dark"
+>
 
 <head>
     <meta charset="UTF-8">
@@ -38,9 +41,25 @@
                 Gerenciar perfis
             </button>
         </section>
+
+        <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Ativar tema claro"
+            title="Ativar tema claro"
+        >
+            <img
+                id="icon-theme"
+                src="./assets/icons/sun.svg"
+                alt="Ícone para alterar tema"
+                aria-hidden="true"
+            >
+        </button>
     </main>
 
     <script src="./assets/js/profiles.js"></script>
+    <script src="./assets/js/theme.js"></script>
 </body>
 
 </html>
